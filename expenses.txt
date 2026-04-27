@@ -1,0 +1,3 @@
+Food - 1000
+food - 1000
+health - 1000
